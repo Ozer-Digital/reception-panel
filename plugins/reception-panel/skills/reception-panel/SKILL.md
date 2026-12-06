@@ -50,7 +50,7 @@ If no invite comes within 5 minutes: they check spam for an email from Reception
 
 **Step 2. Create the agency (they do this in their browser).** Tell them not to paste the invite link into this chat. Then give these steps and wait:
 1. Open the invite link from your email.
-2. Sign up with the same email address the invite was sent to. Use Continue with Google if you see it, or ask for the emailed sign-in link. A different address is refused.
+2. Sign up with the same email address the invite was sent to. Use the emailed sign-in link. Continue with Google only works if their Google account is that same address. A different address is refused.
 3. Fill in three boxes: your agency's name (your clients see it everywhere), your own name, and your web address.
 4. Press **Create my platform**.
 
@@ -80,7 +80,7 @@ If the page that opens asks for an API key instead of showing one Allow button, 
 
 If the page says the app cannot connect because API access is not on, only Reception Panel support can switch it on. Stop and tell them.
 
-**Step 5. Prove it works.** Call `get_account`, then `get_needs_attention` and `list_clients`. Tell them in two or three lines: the agency's name and address, how many clients the plan includes, and what needs attention. If `voice_account_needed` is true, send them to `<address>/admin/settings#voice` to connect it there, and wait.
+**Step 5. Prove it works.** Call `get_account`, then `get_needs_attention` and `list_clients`. Tell them in two or three lines: the agency's name and address, how many clients the plan includes, the free starter minutes it came with (for trying the first receptionist), and what needs attention. If `voice_account_needed` is true, send them to `<address>/admin/settings#voice` to connect it there, and wait.
 
 **Step 6. Offer the first receptionist.** A new agency should set up a receptionist for its own business first, so they hear exactly what a client gets and can demo it to prospects. Offer to do that now with `add-client`, using the agency's own website.
 
@@ -121,7 +121,7 @@ Finish by saying in two lines what is live and what, if anything, is still waiti
 
 Call `get_needs_attention`, `list_clients`, `get_usage` and `get_account`. Then give a short report, most urgent first:
 1. Anything marked urgent in `get_needs_attention` (a paused line, calls that failed overnight).
-2. The wallet, when `get_usage` shows one: minutes left, and say clearly if it is low or empty. Calls stop being answered at zero, so an empty wallet (`cut_off`) goes first, above everything else. There is no tool to add minutes: they do it from `<address>/admin/billing`, which today means emailing support.
+2. The wallet, when `get_usage` shows one: minutes left, and say clearly if it is low or empty. Calls stop being answered at zero, so an empty wallet (`cut_off`) goes first, above everything else. A new agency starts with a few free starter minutes for trying it out; while it has no clients, describe them that way, not as a problem. There is no tool to add minutes: they do it from `<address>/admin/billing`, which today means emailing support.
 3. Each client that is not fully live, and its next step. Work it out from `get_client` (number, approval, forwarding) and `get_audit`: number, a first call, approval, go-live check, forwarding.
 4. The plan: clients included, active, and any extra monthly charge.
 
