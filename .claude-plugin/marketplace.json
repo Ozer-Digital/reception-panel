@@ -1,0 +1,12 @@
+{
+  "name": "reception-panel",
+  "description": "Run your agency on Reception Panel by chatting: sign up, add clients, go live and check what needs attention.",
+  "owner": { "name": "Reception Panel" },
+  "plugins": [
+    {
+      "name": "reception-panel",
+      "source": "./plugins/reception-panel",
+      "description": "The /reception-panel skill for agencies on Reception Panel: sign up, connect, add a client, check status."
+    }
+  ]
+}
