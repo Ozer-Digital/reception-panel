@@ -13,19 +13,21 @@ In Claude Code, type:
 
 ## Use
 
+New to Reception Panel? Start with `signup`.
+
 ```
 /reception-panel:reception-panel signup
 /reception-panel:reception-panel add-client
 /reception-panel:reception-panel status
 ```
 
-- `signup` takes you from your invite link to a live agency with Claude connected to it.
+- `signup` takes you from nothing to a live agency: buying Reception Panel, your invite, your agency's name and address, and connecting Claude to it.
 - `add-client` adds a client from its website or a few lines, picks a voice, gets a phone number, sends the words to the owner to approve, runs the go-live check, and gives you the call forwarding steps.
 - `status` tells you what needs your attention today.
 
 ## What you need
 
-An invite link to Reception Panel (it is invite-only for now; ask the person who sold it to you) and Claude Code. No keys and no other accounts.
+Claude Code. The skill takes you through buying Reception Panel (you pay on its own checkout page, never in the chat) and everything after. No keys and no other accounts.
 
 ## What it will never do without asking you first
 
