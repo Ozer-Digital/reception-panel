@@ -71,10 +71,12 @@ Then connect, keeping the person signed in to their dashboard in their browser:
   ```
   claude mcp add --transport http --scope user reception-panel <address>/api/mcp
   ```
-  Do not add a header or a key to that command. Then ask them to type `/mcp`, choose `reception-panel` and choose to sign in. If it is not in the list, they close and reopen Claude Code and type `/mcp` again. A page from their own agency opens in the browser asking to connect this app. They press **Allow**.
+  Do not add a header or a key to that command. Then tell them, before they do anything else:
+  1. A new connection only appears after Claude Code restarts. Type `/exit`, run `claude` again in the same folder, then type `/mcp`, choose `reception-panel` and choose to sign in. (After the restart this conversation is gone; when they come back, they run `/reception-panel:reception-panel status` to finish.)
+  2. A page from their own agency opens in their default browser. They must be signed in to their dashboard in that same browser window. If they signed up in a private or incognito window, or another browser or profile, the page will ask for an API key instead: they copy that page's address into the window where their dashboard is open and press **Allow** there.
 - **In the Claude app or website.** Send them to `<address>/admin/assistant`. It has the address to copy and the steps: Customize (or Settings), Connectors, Add custom connector, paste the address, Connect, Allow. Then they start a new chat and switch the connector on.
 
-If the page that opens asks for an API key instead of showing one Allow button, they are not signed in to the dashboard in that browser. They go back to step 3, press **Open your platform**, and try again. They never paste a key here.
+If the page that opens asks for an API key instead of showing one Allow button, they are not signed in to the dashboard in that browser window. Either copy the page's address into the window where the dashboard is open, or sign in at `https://panel.receptionpanel.com/signin` in this window, press **Open your platform**, then reload the page. They never type or paste a key.
 
 If the page says the app cannot connect because API access is not on, only Reception Panel support can switch it on. Stop and tell them.
 
