@@ -1,7 +1,7 @@
 ---
 name: reception-panel
 argument-hint: "[signup | add-client | status]"
-description: Run an agency on Reception Panel (the managed, white-label AI receptionist platform at receptionpanel.com) by chatting. Use for "/reception-panel signup" (from an invite to a signed-in agency with this assistant connected), "/reception-panel add-client" (a new client from a website or a few lines, a voice, a phone number, owner approval, the go-live check and call forwarding), "/reception-panel status" (what needs attention today), or whenever the person asks to set up their agency, add or launch a client, or check on their receptionists on Reception Panel.
+description: Run an agency on Reception Panel (the managed, white-label AI receptionist platform at receptionpanel.com) by chatting. Use for "/reception-panel signup" (from nothing: buying Reception Panel, the emailed invite, the agency, and connecting this assistant), "/reception-panel add-client" (a new client from a website or a few lines, a voice, a phone number, owner approval, the go-live check and call forwarding), "/reception-panel status" (what needs attention today), or whenever the person asks to set up their agency, add or launch a client, or check on their receptionists on Reception Panel.
 ---
 
 # Reception Panel

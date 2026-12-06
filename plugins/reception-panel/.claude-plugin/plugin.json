@@ -1,6 +1,6 @@
 {
   "name": "reception-panel",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "The /reception-panel skill: sign up your agency on Reception Panel, add clients and check what needs attention, by chatting.",
   "author": { "name": "Reception Panel" },
   "homepage": "https://receptionpanel.com"
